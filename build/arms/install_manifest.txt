@@ -1,0 +1,17 @@
+/home/shemeera/intern_ws/install/arms/share/arms/scripts/arms.py
+/home/shemeera/intern_ws/install/arms/lib/arms/arms.py
+/home/shemeera/intern_ws/install/arms/share/ament_index/resource_index/package_run_dependencies/arms
+/home/shemeera/intern_ws/install/arms/share/ament_index/resource_index/parent_prefix_path/arms
+/home/shemeera/intern_ws/install/arms/share/arms/environment/ament_prefix_path.sh
+/home/shemeera/intern_ws/install/arms/share/arms/environment/ament_prefix_path.dsv
+/home/shemeera/intern_ws/install/arms/share/arms/environment/path.sh
+/home/shemeera/intern_ws/install/arms/share/arms/environment/path.dsv
+/home/shemeera/intern_ws/install/arms/share/arms/local_setup.bash
+/home/shemeera/intern_ws/install/arms/share/arms/local_setup.sh
+/home/shemeera/intern_ws/install/arms/share/arms/local_setup.zsh
+/home/shemeera/intern_ws/install/arms/share/arms/local_setup.dsv
+/home/shemeera/intern_ws/install/arms/share/arms/package.dsv
+/home/shemeera/intern_ws/install/arms/share/ament_index/resource_index/packages/arms
+/home/shemeera/intern_ws/install/arms/share/arms/cmake/armsConfig.cmake
+/home/shemeera/intern_ws/install/arms/share/arms/cmake/armsConfig-version.cmake
+/home/shemeera/intern_ws/install/arms/share/arms/package.xml
