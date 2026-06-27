@@ -42,6 +42,7 @@ class FakeLidarPublisher(Node):
             self.value = 0
 
 
+
 def main(args=None):
     rclpy.init(args=args)
 
