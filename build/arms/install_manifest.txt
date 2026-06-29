@@ -1,5 +1,6 @@
 /home/shemeera/intern_ws/install/arms/share/arms/scripts/arms.py
 /home/shemeera/intern_ws/install/arms/lib/arms/arms.py
+/home/shemeera/intern_ws/install/arms/share/arms/launch/robot.launch.py
 /home/shemeera/intern_ws/install/arms/share/ament_index/resource_index/package_run_dependencies/arms
 /home/shemeera/intern_ws/install/arms/share/ament_index/resource_index/parent_prefix_path/arms
 /home/shemeera/intern_ws/install/arms/share/arms/environment/ament_prefix_path.sh
