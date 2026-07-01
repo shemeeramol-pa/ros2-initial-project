@@ -1,4 +1,0 @@
-Invoking command in '/home/shemeera/intern_ws/build/arms': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/shemeera/intern_ws/build/arms -- -j8 -l8
-Invoked command in '/home/shemeera/intern_ws/build/arms' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/shemeera/intern_ws/build/arms -- -j8 -l8
-Invoking command in '/home/shemeera/intern_ws/build/arms': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/shemeera/intern_ws/build/arms
-Invoked command in '/home/shemeera/intern_ws/build/arms' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/shemeera/intern_ws/build/arms
